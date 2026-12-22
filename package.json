@@ -1,6 +1,6 @@
 {
   "name": "cleantextlab-mcp",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "24 deterministic text tools for AI agents \u2014 URL sanitizer, JSON/SQL/YAML formatters, hex/base64/hash, token counter, cron explainer, and more. Runs locally over stdio; no API key, no network.",
   "type": "module",
   "bin": {
