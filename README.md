@@ -1,5 +1,7 @@
 # cleantextlab-mcp
 
+[![24 deterministic text tools MCP server](https://mcprush.com/badge/24-deterministic-text-tools-mcp/card.svg)](https://mcprush.com/to/24-deterministic-text-tools-mcp?ref=badge)
+
 24 deterministic text tools your agent can call instead of guessing.
 
 An LLM asked to hex-encode a string, strip tracking params from 40 URLs, or count tokens will *approximate* the answer. These tools compute it. Same code as [cleantextlab.com](https://cleantextlab.com), packaged as an MCP server that runs on your machine.
