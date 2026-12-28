@@ -1,6 +1,6 @@
 # cleantextlab-mcp
 
-[![CleanTextLab: 24 deterministic text tools MCP server](https://mcprush.com/badge/24-deterministic-text-tools-mcp/card.svg)](https://mcprush.com/to/24-deterministic-text-tools-mcp?ref=badge)
+[![CleanTextLab: 24 deterministic text tools MCP server](https://mcprush.com/badge/24-deterministic-text-tools-mcp/card.svg)](https://mcprush.com/to/24-deterministic-text-tools-mcp?ref=badge) [![mcptry](https://mcptry.com/badge/com.cleantextlab/mcp)](https://mcptry.com/servers/com.cleantextlab/mcp)
 
 24 deterministic text tools your agent can call instead of guessing.
 
